@@ -5,7 +5,7 @@ Patches APKs to pretend that they can be used as the default phone app. Used to 
 Requirements:
 - Python
 - Java
-- apktool (save it as `apktool.jar`)
+- [apktool](https://apktool.org/docs/install) (save it as `apktool.jar`)
 - `zipalign`
 - `apksigner`
 - `keytool`, unless you have a development keystore already
